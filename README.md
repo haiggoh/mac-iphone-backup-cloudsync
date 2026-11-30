@@ -41,6 +41,7 @@ compiled with the Command Line Tools and ad-hoc-signed locally, so no Gatekeeper
 for direct download):
 
 ```sh
+brew trust --formula haiggoh/tap/mac-iphone-backup-cloudsync   # once: Homebrew 7+ refuses untrusted taps
 brew install haiggoh/tap/mac-iphone-backup-cloudsync
 ```
 
